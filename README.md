@@ -1,6 +1,6 @@
 # Simple MIPS assembly decoder
 
-        quick program that decodes HEX into MIPS instructions, and vice versa
+ quick program that decodes HEX into MIPS instructions, and vice versa
     
 ## Compile and run
 
