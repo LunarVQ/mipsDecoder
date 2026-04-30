@@ -5,12 +5,8 @@
 ## Compile and run
 
 
-        this is was tested using Fil-C 
+ this is was tested using Fil-C 
+ to compile run:
         
-        to compile run:
-        
-        '''filcc -o mips_tool main.c mips_logic.c'''
-        
-        and to run the program:
-
-        '''./mips_tool'''
+        filcc -o mips_tool main.c mips_logic.c
+        ./mips_tool
